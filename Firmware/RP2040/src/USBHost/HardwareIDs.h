@@ -65,8 +65,14 @@ static const HardwareID SWITCH_WIRED_IDS[] =
 
 static const HardwareID N64_IDS[] =
 {
+//    {0x0079, 0x0006} // Retrolink N64 USB gamepad
+};
+
+static const HardwareID DDR_IDS[] =
+{
     {0x0079, 0x0006} // Retrolink N64 USB gamepad
 };
+
 
 struct HostTypeMap
 {
@@ -85,6 +91,7 @@ static const HostTypeMap HOST_TYPE_MAP[] =
     { SWITCH_PRO_IDS, sizeof(SWITCH_PRO_IDS) / sizeof(HardwareID), HostDriverType::SWITCH_PRO },
     { PSCLASSIC_IDS, sizeof(PSCLASSIC_IDS) / sizeof(HardwareID), HostDriverType::PSCLASSIC },
     { N64_IDS, sizeof(N64_IDS) / sizeof(HardwareID), HostDriverType::N64 },
+    { DDR_IDS, sizeof(DDR_IDS) / sizeof(HardwareID), HostDriverType::DDR },
 };
 
 #endif // _HW_ID_H_
